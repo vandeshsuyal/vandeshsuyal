@@ -1,6 +1,6 @@
 <!-- Animated Waving Gradient Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E293B,100:00D2FF&height=220&section=header&text=Vandesh%20Suyal&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descAlignY=60&descSize=20&font=Outfit&animation=twinkling" width="100%" alt="Vandesh Suyal Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,100:00D2FF&height=220&section=header&text=Vandesh%20Suyal&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20DevSecOps%20Engineer%20%7C%20Cloud%20Solutions%20Architect&descAlignY=60&descSize=20&animation=twinkling" width="100%" alt="Vandesh Suyal Banner" />
 </p>
 
 <!-- Dual Animated Typing SVGs -->
