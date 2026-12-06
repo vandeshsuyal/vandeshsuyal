@@ -1,17 +1,112 @@
-# 💫 About Me:
-🔧 Working on: DevOps projects, CI/CD pipelines, cloud infrastructure, and automation.<br><br>🤝 Collaborating on: DevOps, Cloud, and open-source projects.<br><br>🆘 Looking for help with: Improving my DevOps skills and learning industry best practices.<br><br>🌱 Currently learning: Microsoft Azure, Terraform, Docker, Kubernetes, Jenkins, and GitHub Actions.<br><br>⚡ Fun fact: I love automating repetitive tasks and turning manual work into efficient workflows.
+<div align="center">
 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · vandeshsuyal</sub></p>
+<h1>vandeshsuyal</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vandeshsuyal786@gmail.com) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=vandeshsuyal&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=vandeshsuyal&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vandeshsuyal&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p><a href="https://github.com/vandeshsuyal">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/261600634?v=4" width="180" alt="vandeshsuyal GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
----
-[![](https://komarev.com/ghpvc/?username=vandeshsuyal&icon=0&color=0)](https://visitcount.itsvg.in)
+<h2>What teams can evaluate quickly</h2>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HCL · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>29 contributions · 5 active days</p></td>
+</tr>
+</table>
 
-LinkedIn GitHub Gmail Profile Views
+<p><sub>Building useful software and sharing the work in public.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>5</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>29</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vandeshsuyal"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=vandeshsuyal&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F261600634%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=vandeshsuyal&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F261600634%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="vandeshsuyal GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=vandeshsuyal&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F261600634%3Fv%3D4&repos=vandeshsuyal%2Fvandeshsuyal%2Cvandeshsuyal%2FKaruna-Suyal%2Cvandeshsuyal%2FB18-Vandesh-Infra-DI%2Cvandeshsuyal%2Fgame&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=vandeshsuyal&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F261600634%3Fv%3D4&repos=vandeshsuyal%2Fvandeshsuyal%2Cvandeshsuyal%2FKaruna-Suyal%2Cvandeshsuyal%2FB18-Vandesh-Infra-DI%2Cvandeshsuyal%2Fgame&v=recruiter-projects-1&mode=dark" width="100%" alt="vandeshsuyal selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/vandeshsuyal/vandeshsuyal">vandeshsuyal</a></h3>
+<p>A selected public project.</p>
+<p><sub>⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/vandeshsuyal/vandeshsuyal">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/vandeshsuyal/Karuna-Suyal">Karuna-Suyal</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/vandeshsuyal/B18-Vandesh-Infra-DI">B18-Vandesh-Infra-DI</a></h3><p>A selected public project.</p><p><sub>HCL · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/vandeshsuyal/game">game</a></h3><p>my first game is open</p><p><sub>Open source · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=vandeshsuyal&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F261600634%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=vandeshsuyal&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F261600634%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="vandeshsuyal technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="50%" align="center"><strong>HCL</strong><br /><sub>90% of public code</sub></td>
+<td width="50%" align="center"><strong>HTML</strong><br /><sub>10% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=vandeshsuyal&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F261600634%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=vandeshsuyal&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F261600634%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="vandeshsuyal contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/vandeshsuyal">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>vandeshsuyal · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vandeshsuyal">GitSkins</a></sub></p>
